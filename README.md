@@ -5,8 +5,8 @@ Proyek aplikasi konsol Kotlin untuk mengelola agenda tugas siswa secara terstruk
 
 
 ## Identitas
-- **Nama**: Vinno Yakin
-- **Kelas**: XI RPL
+- **Nama**: Steve Andrean
+- **Kelas**: XI TIP 1
 - **Mata Pelajaran**: Mobile Programming
 
 
